@@ -33,7 +33,7 @@ Sometimes the .sbt_config file isn't set when it is installed OR the defaults ju
 
 The two images above are very common if there's an issue when you're trying to login. This is almost always caused by a mismatch in the Java version being used to run the app. Tinderbox is built and runs using Java 7, and most often other computers will try to run Java 6 or 8. You can fix this by downloading the appropriate Java JDK version.
 
-## java.io.IOError: java.io.EOFException
+###java.io.IOError: java.io.EOFException
 When using the bot you will get a stack trace that looks like this:
 
 ```
