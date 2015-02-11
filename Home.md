@@ -32,3 +32,17 @@ Sometimes the .sbt_config file isn't set when it is installed OR the defaults ju
 ![Login Error](https://pbs.twimg.com/media/B9hXCBJIcAItsnu.png)
 
 The two images above are very common if there's an issue when you're trying to login. This is almost always caused by a mismatch in the Java version being used to run the app. Tinderbox is built and runs using Java 7, and most often other computers will try to run Java 6 or 8. You can fix this by downloading the appropriate Java JDK version.
+
+## java.io.IOError: java.io.EOFException
+When using the bot you will get a stack trace that looks like this:
+
+```
+[ERROR] [02/10/2015 10:19:18.195] [application-akka.actor.default-dispatcher-5] [LocalActorRefProvider(akka://application)] guardian failed, shutting down system
+java.io.IOError: java.io.EOFException
+    at org.mapdb.Volume$FileChannelVol.getByte(Volume.java:860)
+    at org.mapdb.Volume.getUnsignedShort(Volume.java:91)
+    at org.mapdb.StoreWAL.longStackGetPage(StoreWAL.java:1077)
+    at [LOTS MORE STACK TRACE]
+```
+
+This is caused by a bug in the internal database known as MapDB. Unfortunately, there is no quick fix for this, and it may be something you'll have to live with until a better DB or updated DB can be placed into the code.
