@@ -18,6 +18,13 @@ If this is the first time you're running the app, it may take up to 20 minutes t
 
 ## Common Errors
 
+**java.lang.OutOfMemoryError: GC overhead limit exceeded**
+Sometimes the .sbt_config file isn't set when it is installed OR the defaults just aren't enough. There are two potential fixes:
+
+1. (Mac OSX) Create a file at **~/.sbt_config** and paste the contents:
+``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=2G -Xmx2048M" ```
+2. Start up SBT using the command **sbt -mem 2048 run** (thanks to @damianpoole).
+
 **Errors trying to log in**
 ![SBT Error](https://pbs.twimg.com/media/B9hXCzGIMAAKjq4.png)
 ![Login Error](https://pbs.twimg.com/media/B9hXCBJIcAItsnu.png)
