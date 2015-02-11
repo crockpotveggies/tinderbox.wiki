@@ -8,6 +8,8 @@ Getting a couple common questions about building and running the app on OSX. Her
 2. Download SBT. This can be done in a couple ways, either through SBT website http://www.scala-sbt.org/ or download SBT via Homebrew by invoking **brew install sbt** in Terminal.
 3. Once you have these two programs downloaded, you can either boot up the app by using the OSX .app launcher included with the repo or via terminal from the project directory root type **sbt run**.
 
+If you still have issues running the app, please add a comment at this issue: https://github.com/crockpotveggies/tinderbox/issues/1
+
 ### A note for Windows
 
 It's been a while since I've worked with Windows so I don't have any support for that just yet. However, if you want to give it a try most issues you'll experience usually come down to SBT configs or issues with the JAVA_HOME variable.
