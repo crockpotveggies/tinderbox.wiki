@@ -8,6 +8,18 @@ Getting a couple common questions about building and running the app on OSX. Her
 2. Download SBT. This can be done in a couple ways, either through SBT website http://www.scala-sbt.org/ or download SBT via Homebrew by invoking **brew install sbt** in Terminal.
 3. Once you have these two programs downloaded, you can either boot up the app by using the OSX .app launcher included with the repo or via terminal from the project directory root type **sbt run**.
 
+### A note for Windows
+
+It's been a while since I've worked with Windows so I don't have any support for that just yet. However, if you want to give it a try most issues you'll experience usually come down to SBT configs or issues with the JAVA_HOME variable.
+
 ### Heads up!
 
 If this is the first time you're running the app, it may take up to 20 minutes to fetch dependencies. This is partly because StanfordNLP is a beast and is at least 130MB big. This is on top of all the other dependencies.
+
+## Common Errors
+
+**Errors trying to log in**
+![SBT Error](https://pbs.twimg.com/media/B9hXCzGIMAAKjq4.png)
+![Login Error](https://pbs.twimg.com/media/B9hXCBJIcAItsnu.png)
+
+The two images above are very common if there's an issue when you're trying to login. This is almost always caused by a mismatch in the Java version being used to run the app. Tinderbox is built and runs using Java 7, and most often other computers will try to run Java 6 or 8. You can fix this by downloading the appropriate Java JDK version.
