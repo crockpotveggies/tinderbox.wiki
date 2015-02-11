@@ -46,3 +46,5 @@ java.io.IOError: java.io.EOFException
 ```
 
 This is caused by a bug in the internal database known as MapDB. Unfortunately, there is no quick fix for this, and it may be something you'll have to live with until a better DB or updated DB can be placed into the code.
+
+If you experience this error, please leave a comment at https://github.com/crockpotveggies/tinderbox/issues/2
