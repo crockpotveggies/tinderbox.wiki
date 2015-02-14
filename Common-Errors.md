@@ -9,6 +9,8 @@ Sometimes the .sbt_config file isn't set when it is installed OR the defaults ju
 ``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=2G -Xmx2048M" ```
 3. Start up SBT using the command **sbt -mem 2048 run** (thanks to @damianpoole).
 
+If you continue to have issues, please leave a message on this issue: https://github.com/crockpotveggies/tinderbox/issues/7
+
 ##Errors trying to log in
 ![SBT Error](https://pbs.twimg.com/media/B9hXCzGIMAAKjq4.png)
 ![Login Error](https://pbs.twimg.com/media/B9hXCBJIcAItsnu.png)
