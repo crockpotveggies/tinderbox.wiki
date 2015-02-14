@@ -1,11 +1,13 @@
 Because Tinderbox is sort of a "hack" on top of the Tinder API, you may encounter some common errors. Also, some users with older machines or lack of memory can also run into some common errors. These errors are outlined here:
 
 ##java.lang.OutOfMemoryError: GC overhead limit exceeded
-Sometimes the .sbt_config file isn't set when it is installed OR the defaults just aren't enough. There are two potential fixes:
+Sometimes the .sbt_config file isn't set when it is installed OR the defaults just aren't enough. Try the following options one-at-a-time in order to resolve the problem:
 
-1. (Mac OSX) Create a file at **~/.sbt_config** and paste the contents:
+1. Add the following line to the **~/.bash_profile** in OSX or Linux:
+``` export _JAVA_OPTIONS="-Xms1024m -Xmx2G -Xss256m -XX:MaxPermSize=4G" ```
+2. (Mac OSX) Create a file at **~/.sbt_config** and paste the contents:
 ``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=2G -Xmx2048M" ```
-2. Start up SBT using the command **sbt -mem 2048 run** (thanks to @damianpoole).
+3. Start up SBT using the command **sbt -mem 2048 run** (thanks to @damianpoole).
 
 ##Errors trying to log in
 ![SBT Error](https://pbs.twimg.com/media/B9hXCzGIMAAKjq4.png)
