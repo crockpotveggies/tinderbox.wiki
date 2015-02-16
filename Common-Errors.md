@@ -4,9 +4,9 @@ Because Tinderbox is sort of a "hack" on top of the Tinder API, you may encounte
 Sometimes the .sbt_config file isn't set when it is installed OR the defaults just aren't enough. Try the following options one-at-a-time in order to resolve the problem:
 
 1. Add the following line to the **~/.bash_profile** in OSX or Linux:
-``` export _JAVA_OPTIONS="-Xms1024m -Xmx2G -Xss256m -XX:MaxPermSize=4G" ```
+``` export _JAVA_OPTIONS="-XX:+CMSClassUnloadingEnabled -XX:+UseConcMarkSweepGC -Xms1024m -Xmx2G -Xss256m -XX:MaxPermSize=4G" ```
 2. (Mac OSX) Create a file at **~/.sbt_config** and paste the contents:
-``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:MaxPermSize=2G -Xmx2048M" ```
+``` SBT_OPTS="-XX:+CMSClassUnloadingEnabled -XX:+UseConcMarkSweepGC -Xms1024m -Xmx2G -Xss256m -XX:MaxPermSize=4G" ```
 3. Start up SBT using the command **sbt -mem:2048 run** (thanks to @damianpoole).
 
 If you continue to have issues, please leave a message here: https://github.com/crockpotveggies/tinderbox/issues/7
