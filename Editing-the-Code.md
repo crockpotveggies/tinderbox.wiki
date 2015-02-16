@@ -10,17 +10,22 @@ If you still have issues running the app, please add a comment at this issue: ht
 
 ## Creating a "dist"
 
-By typing **sbt dist** you will create a fully-packaged version of the app. The package will appear in `target/universal/tinderbox-1.1-SNAPSHOT.zip` (replace `1.1` with the current version). The OSX .app launcher needs the contents of the package to be unzipped to the project root so the structure looks like this:
+There is a build script available to automate the unzipping and moving of dist files into the dist folder. From the project directory root, type:
+
+```
+bash lib/build_tinderbox_dist
+```
+
+The OSX .app launcher needs the contents of the package to be unzipped to the project root so the structure looks like this:
 
 - project root
 -- dist
---- bin
---- conf
---- lib
---- README.md
---- share
-
-Note that the unzipped package is re-named to `dist`.
+--- tinderbox-1.1-SNAPSHOT
+---- bin
+---- conf
+---- lib
+---- README.md
+---- share
 
 ## A note for Windows
 
