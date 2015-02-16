@@ -9,7 +9,16 @@ Getting a couple common questions about building and running the app on OSX. Her
 
 If you still have issues running build scripts, please add a comment at this issue: https://github.com/crockpotveggies/tinderbox/issues/1
 
-## Building the code
+## Running in "dev" mode
+
+If you're making heavy changes and want to see your changes immediately, you can do so by using SBT's incremental compiler. SBT will look for changes in files and compile on-demand. You will need to refresh Tinderbox in the browser to see the changes.
+
+You can run SBT incremental compiling with the command:
+```
+sbt ~run
+```
+
+## Building the "dist"
 
 If you've modified any of the source files and want to run Tinderbox the standard way (without using `sbt run`), you'll need to re-build the code. There is a build script available to automate the unzipping and moving of dist files into the dist folder. From the project directory root, type:
 
