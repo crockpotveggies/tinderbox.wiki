@@ -20,7 +20,7 @@ The OSX .app launcher needs the contents of the package to be unzipped to the pr
 
 ```
 - project root
-- dist
+-- dist
 --- tinderbox-1.1-SNAPSHOT
 ---- bin
 ---- conf
