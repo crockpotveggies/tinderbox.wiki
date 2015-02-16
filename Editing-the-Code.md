@@ -18,14 +18,16 @@ bash lib/build_tinderbox_dist
 
 The OSX .app launcher needs the contents of the package to be unzipped to the project root so the structure looks like this:
 
+```
 - project root
--- dist
+- dist
 --- tinderbox-1.1-SNAPSHOT
 ---- bin
 ---- conf
 ---- lib
 ---- README.md
 ---- share
+```
 
 ## A note for Windows
 
