@@ -2,7 +2,7 @@
 
 ## Getting Up and Running
 
-First time building Tinderbox? Check out this page: https://github.com/crockpotveggies/tinderbox/wiki/Getting-Up-and-Running.
+First time running Tinderbox? Check out this page: https://github.com/crockpotveggies/tinderbox/wiki/Getting-Up-and-Running.
 
 ## Common Errors
 
