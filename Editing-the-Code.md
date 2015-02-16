@@ -9,9 +9,9 @@ Getting a couple common questions about building and running the app on OSX. Her
 
 If you still have issues running build scripts, please add a comment at this issue: https://github.com/crockpotveggies/tinderbox/issues/1
 
-## Building a "dist"
+## Building the code
 
-There is a build script available to automate the unzipping and moving of dist files into the dist folder. From the project directory root, type:
+If you've modified any of the source files and want to run Tinderbox the standard way (without using `sbt run`), you'll need to re-build the code. There is a build script available to automate the unzipping and moving of dist files into the dist folder. From the project directory root, type:
 
 ```
 bash lib/build_tinderbox_dist
