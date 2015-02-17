@@ -11,7 +11,7 @@ If you still have issues running build scripts, please add a comment at this iss
 
 ## Running in "dev" mode
 
-If you're making heavy changes and want to see your changes immediately, you can do so by using SBT's incremental compiler. SBT will look for changes in files and compile on-demand. You will need to refresh Tinderbox in the browser to see the changes.
+If you're making heavy changes and want to see them immediately, you can do so by using SBT's incremental compiler. SBT will look for changes in files and compile on-demand. You will need to refresh Tinderbox in the browser to see the changes.
 
 You can run SBT incremental compiling with the command:
 ```
