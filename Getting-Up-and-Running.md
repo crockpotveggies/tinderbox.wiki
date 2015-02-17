@@ -1,6 +1,6 @@
 ## Running on Mac OSX
 
-Getting a couple common questions about building and running the app on OSX. Here's a brief summary on how to get up and running.
+Getting a couple common questions about running the app on OSX. Here's a brief summary on how to get going.
 
 1. Tinderbox was built using Java 7. You can grab a copy from http://www.oracle.com/technetwork/java/javaseproducts/downloads/index.html. The latest version of Java is 8, so you may have to downgrade if 8 is not compatible.
 2. Boot up the app by using the OSX .app launcher included with the repo or via terminal from the project directory. Available start-up commands can be found in the README.
