@@ -1,5 +1,12 @@
 Because Tinderbox is sort of a "hack" on top of the Tinder API, you may encounter some common errors. Also, some users with older machines or lack of memory can also run into some common errors. These errors are outlined here:
 
+## No session found for user with api_token: xxx-xxxx-xxx
+Tinderbox will display this message in the logs when the authentication token with Tinder has expired. To remedy the problem, follow these steps:
+
+1. Logout of Tinderbox
+2. Shut down the app
+3. Restart the app and log back in
+
 ##java.lang.OutOfMemoryError: GC overhead limit exceeded
 Sometimes the .sbt_config file isn't set when it is installed OR the defaults just aren't enough. Try the following options one-at-a-time in order to resolve the problem:
 
