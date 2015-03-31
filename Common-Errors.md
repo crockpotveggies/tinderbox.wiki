@@ -1,5 +1,10 @@
 Because Tinderbox is sort of a "hack" on top of the Tinder API, you may encounter some common errors. Also, some users with older machines or lack of memory can also run into some common errors. These errors are outlined here:
 
+## java.lang.UnsupportedClassVersionError: controllers/routes : Unsupported major.minor version 51.0
+If you're having difficulty starting up Tinderbox and seeing this message, this is an indication that you're using the wrong version of Java. On some machines Java 1.8 works, but occasionally spits out errors. The recommended Java JDK is 1.7.
+
+In later versions of Tinderbox, a commit was merged which checks the version of Java being used to start up the machine and prints an error if there is a version mismatch.
+
 ## No session found for user with api_token: xxx-xxxx-xxx
 Tinderbox will display this message in the logs when the authentication token with Tinder has expired. To remedy the problem, follow these steps:
 
