@@ -3,7 +3,7 @@
 ## Prerequisites
 Getting a couple common questions about building and running the app on OSX. Here's a brief summary on how to get up and running.
 
-1. Download latest Java JDK http://www.oracle.com/technetwork/java/javaseproducts/downloads/index.html (note don't download the JRE, but the JDK)
+1. Download Java JDK 1.7 (http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) (Note don't download the JRE, but the JDK. Newest version will throw Unsupported JDK: java.specification.version 1.8 != 1.7)
 2. Download SBT. This can be done in a couple ways, either through SBT website http://www.scala-sbt.org/ or download SBT via Homebrew by invoking **brew install sbt** in Terminal. Tinderbox uses an older version of SBT `0.13.2`.
 3. Once you have these two programs downloaded, you can boot up SBT to run the source code via Terminal. From the project directory root type **sbt run**. If you want to use incremental compiling, then type **sbt ~run**.
 
